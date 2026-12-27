@@ -80,7 +80,8 @@
   /* =============== القلب الدوّار =============== */
   function initOrbit() {
     var ring = $('#ring'); if (!ring) return;
-    var imgs = M.herImgs, N = imgs.length;
+    var imgs = innerWidth < 700 ? M.herImgs.filter(function (_, i) { return i % 2 === 0; }) : M.herImgs;
+    var N = imgs.length;
     var list = imgs.map(function (m) { return { t: 'img', src: m.src }; });
     var cards = imgs.map(function (m, i) {
       var b = document.createElement('button');
@@ -439,6 +440,30 @@
     els.forEach(function (el) { io.observe(el); });
   }
 
+  /* =============== عمق مع التمرير (2.5D) =============== */
+  function initDepth() {
+    if (reduce) return;
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.panel, .band'));
+    if (!cards.length) return;
+    var ticking = false;
+    function paint() {
+      ticking = false;
+      var vh = innerHeight;
+      for (var i = 0; i < cards.length; i++) {
+        var r = cards[i].getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) continue;
+        var c = (r.top + r.height / 2 - vh / 2) / vh;
+        c = Math.max(-1, Math.min(1, c));
+        cards[i].style.setProperty('--rx', (c * 2.1).toFixed(2) + 'deg');
+        cards[i].style.setProperty('--ty', (c * -7).toFixed(1) + 'px');
+      }
+    }
+    function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
+    addEventListener('scroll', onScroll, { passive: true });
+    addEventListener('resize', onScroll);
+    paint();
+  }
+
   /* =============== ميل القلب =============== */
   function initTilt() {
     var wrap = document.querySelector('.mosaic-wrap') || document.querySelector('.orbit');
@@ -473,7 +498,7 @@
     $('#promises').innerHTML = C.promises.map(function (p) { return '<li>' + p + '</li>'; }).join('');
     initHearts3(); initOrbit(); initCountdown(); initCalendar(); initRoad();
     initDates(); initEyes(); initTracks(); initFilms(); initUs(); initAsk(); initEnd(); initNav();
-    initReveal(); initTilt();
+    initReveal(); initTilt(); initDepth();
   }
   window.Main = { start: start };
 })();
