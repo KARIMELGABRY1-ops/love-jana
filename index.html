@@ -3,46 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>بحبك يا مراتي — ٢٠٢٧</title>
-<meta name="description" content="حاجة من كيمي لجنجونة.. ٢٠٢٧">
+<title>بحبك يا مراتي · ٢٠٢٧</title>
+<meta name="description" content="حاجة من كيمي لجنجونة · ٢٠٢٧">
 <meta name="theme-color" content="#2a050f">
-<meta property="og:title" content="بحبك يا مراتي — ٢٠٢٧">
+<meta property="og:title" content="بحبك يا مراتي · ٢٠٢٧">
 <meta property="og:description" content="فيه حاجة مستنياكي">
 <meta property="og:image" content="assets/img/jenny.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath d='M16 28S2 19.5 2 10.2C2 5.6 5.5 2 9.8 2c2.6 0 4.9 1.3 6.2 3.4C17.3 3.3 19.6 2 22.2 2 26.5 2 30 5.6 30 10.2 30 19.5 16 28 16 28Z' fill='%23c9ad88'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath d='M16 28S2 19.5 2 10.2C2 5.6 5.5 2 9.8 2c2.6 0 4.9 1.3 6.2 3.4C17.3 3.3 19.6 2 22.2 2 26.5 2 30 5.6 30 10.2 30 19.5 16 28 16 28Z' fill='%23b08d54'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="is-locked">
 
+<div class="bg" aria-hidden="true">
+  <span class="flo f1"></span><span class="flo f2"></span><span class="flo f3"></span><span class="flo f4"></span>
+</div>
 <div class="grain" aria-hidden="true"></div>
-<div class="glow" aria-hidden="true"></div>
 <div id="petals" aria-hidden="true"></div>
 
-<!-- ==================== المدخل ==================== -->
+<!-- ==================== المدخل: ظرف وشمع ==================== -->
 <div id="gate">
-  <div class="veil veil-r"></div>
-  <div class="veil veil-l"></div>
-
-  <div class="gate-inner">
-    <p class="gate-year">٢٠٢٧</p>
-    <h1 class="gate-title">بحبك يا مراتي</h1>
-    <p class="gate-sub">جنجونتي.. فيه حاجة مستنياكي</p>
-
-    <button class="seal" id="seal" type="button" aria-label="امسكي الدايرة ثانيتين عشان تفتحي">
-      <svg class="seal-ring" viewBox="0 0 120 120" aria-hidden="true">
-        <circle class="ring-bg" cx="60" cy="60" r="54"></circle>
-        <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="54"></circle>
-      </svg>
-      <span class="seal-core" aria-hidden="true">
-        <svg viewBox="0 0 32 29"><use href="#heart"/></svg>
-      </span>
-    </button>
-
-    <p class="gate-hint" id="gateHint">امسكي الدايرة ثانيتين</p>
-    <p class="verse gate-verse" id="gateVerse"></p>
+  <div class="env-wrap">
+    <div class="env">
+      <div class="env-body"></div>
+      <div class="env-card">
+        <p class="env-to">لجنجونة</p>
+        <p class="env-line">فيه حاجة جواها مستنياكي</p>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <button class="seal" id="seal" type="button" aria-label="دوسي على الشمع">
+        <svg viewBox="0 0 32 29" aria-hidden="true"><use href="#heart"/></svg>
+      </button>
+    </div>
+    <p class="env-hint" id="gateHint">دوسي على الشمع</p>
+    <p class="verse light" id="gateVerse"></p>
   </div>
 </div>
 
@@ -63,120 +60,172 @@
   </nav>
 
   <!-- ٠١ -->
-  <section id="hero" class="sec hero">
-    <p class="kicker">٠١ — البداية</p>
-    <h2 class="h1" id="hHead"></h2>
-    <p class="lead" id="hTag"></p>
-    <div class="mosaic-wrap">
-      <div class="mosaic" id="mosaic" aria-label="قلب من صورنا"></div>
-      <svg class="mosaic-heart" viewBox="0 0 100 100" aria-hidden="true">
-        <path d="M50 91C22 72 6 55 6 35.5C6 21 17.5 10 31 10c8.5 0 15 4.2 19 10.5C54 14.2 60.5 10 69 10c13.5 0 25 11 25 25.5C94 55 78 72 50 91Z"/>
-      </svg>
+  <section id="hero" class="sec">
+    <div class="panel">
+      <div class="panel-in">
+        <svg class="bow" viewBox="0 0 120 80" aria-hidden="true">
+          <g fill="none" stroke="#7d1b2f" stroke-width="2.2" stroke-linecap="round">
+            <path d="M60 33C49 16 24 9 17 23c-6 12 21 19 43 10Z"/>
+            <path d="M60 33c11-17 36-24 43-10 6 12-21 19-43 10Z"/>
+            <path d="M55 37 34 70M65 37 86 70"/>
+          </g>
+          <circle cx="60" cy="33" r="6.5" fill="#7d1b2f"/>
+        </svg>
+        <p class="kicker" data-t="hero.k">٠١ · البداية</p>
+        <h2 class="script-h" id="hHead"></h2>
+        <p class="lead" id="hTag"></p>
+        <div class="hearts3" id="hearts3"></div>
+        <p class="orn" aria-hidden="true"><span></span><svg viewBox="0 0 32 29"><use href="#heart"/></svg><span></span></p>
+        <p class="verse" id="vHero"></p>
+        <div class="center"><a class="btn" href="#y2027">يلا بينا</a></div>
+      </div>
     </div>
-    <p class="verse" id="vHero"></p>
-    <a class="btn ghost" href="#y2027">يلا بينا</a>
+  </section>
+
+  <!-- قلب الصور -->
+  <section id="heart-of-photos" class="band">
+    <p class="kicker light" data-t="heart.k">قلب من صورنا</p>
+    <div class="orbit" id="orbit">
+      <div class="ring" id="ring"></div>
+      <img class="cutout" src="assets/img/jenny.webp" alt="جني" decoding="async">
+    </div>
+    <p class="small-note" data-t="heart.note">صور بتلف حواليها</p>
   </section>
 
   <!-- ٠٢ -->
   <section id="y2027" class="sec">
-    <p class="kicker">٠٢ — اليوم الكبير</p>
-    <h2 class="big-date" id="bigDate">٢٧ / ٧ / ٢٠٢٧</h2>
-    <p class="lead">فاضل بالظبط</p>
-    <div class="count" id="count">
-      <div class="unit"><b id="cd">٠</b><span>يوم</span></div>
-      <div class="unit"><b id="ch">٠</b><span>ساعة</span></div>
-      <div class="unit"><b id="cm">٠</b><span>دقيقة</span></div>
-      <div class="unit"><b id="cs">٠</b><span>ثانية</span></div>
+    <div class="panel">
+      <div class="panel-in">
+        <p class="kicker" data-t="y2027.k">٠٢ · اليوم الكبير</p>
+        <h2 class="script-h gold" id="bigDate">٢٧ / ٧ / ٢٠٢٧</h2>
+        <div class="cal-wrap">
+          <div class="cal" id="calendar" aria-label="تقويم يوليو ٢٠٢٧"></div>
+        </div>
+        <p class="lead" data-t="y2027.lead">فاضل بالظبط</p>
+        <div class="count" id="count">
+          <div class="unit"><b id="cd">٠</b><span>يوم</span></div>
+          <div class="unit"><b id="ch">٠</b><span>ساعة</span></div>
+          <div class="unit"><b id="cm">٠</b><span>دقيقة</span></div>
+          <div class="unit"><b id="cs">٠</b><span>ثانية</span></div>
+        </div>
+        <div class="road"><span class="road-fill" id="roadFill"></span></div>
+        <p class="road-lbl" id="roadLbl"></p>
+        <div class="letter" id="letter2027"></div>
+        <ul class="promises" id="promises"></ul>
+      </div>
     </div>
-    <div class="road"><span class="road-fill" id="roadFill"></span></div>
-    <p class="road-lbl" id="roadLbl"></p>
-    <div class="letter" id="letter2027"></div>
-    <ul class="promises" id="promises"></ul>
   </section>
 
   <!-- ٠٣ -->
   <section id="days" class="sec">
-    <p class="kicker">٠٣ — أيامنا</p>
-    <h2>أيام ليها مكان</h2>
-    <p class="lead">كل تاريخ فيهم عدّى.. وكل واحد فيهم لسه موجود</p>
-    <ol class="tl" id="timeline"></ol>
-    <h3 class="sub-h">ميلادنا</h3>
-    <div class="bds" id="bdays"></div>
-    <p class="verse" id="vDays"></p>
+    <div class="panel">
+      <div class="panel-in">
+        <p class="kicker" data-t="days.k">٠٣ · أيامنا</p>
+        <h2 class="script-h" data-t="days.h">أيام ليها مكان</h2>
+        <p class="lead" data-t="days.lead">كل تاريخ فيهم عدّى</p>
+        <ol class="tl" id="timeline"></ol>
+        <h3 class="sub-h" data-t="days.sub">ميلادنا</h3>
+        <div class="bds" id="bdays"></div>
+        <p class="verse" id="vDays"></p>
+      </div>
+    </div>
   </section>
 
   <!-- ٠٤ -->
-  <section id="eyes" class="sec">
-    <p class="kicker">٠٤ — عيونك</p>
-    <h2>عيونك</h2>
-    <p class="lead">لسه أول نظرة منهم بتوقّف الدنيا</p>
+  <section id="eyes" class="band">
+    <p class="kicker light" data-t="eyes.k">٠٤ · عيونك</p>
+    <h2 class="band-h" data-t="eyes.h">عيونك</h2>
+    <p class="lead light" data-t="eyes.lead">لسه أول نظرة</p>
     <div class="strip"><div class="strip-track" id="eyesStrip"></div></div>
-    <p class="verse" id="vEyes"></p>
+    <p class="verse light" id="vEyes"></p>
   </section>
 
   <!-- ٠٥ -->
   <section id="songs" class="sec">
-    <p class="kicker">٠٥ — أغانينا</p>
-    <h2>أغاني ٢٠٢٧</h2>
-    <p class="lead">أربع أغاني.. واحدة منهم لليوم الكبير</p>
-    <div class="tracks" id="tracks"></div>
+    <div class="panel">
+      <div class="panel-in">
+        <p class="kicker" data-t="songs.k">٠٥ · أغانينا</p>
+        <h2 class="script-h" data-t="songs.h">أغاني ٢٠٢٧</h2>
+        <p class="lead" data-t="songs.lead">راديو صغير</p>
+        <div class="tracks" id="tracks"></div>
+      </div>
+    </div>
   </section>
 
   <!-- ٠٦ -->
-  <section id="films" class="sec">
-    <p class="kicker">٠٦ — ذكرياتنا بتتحرك</p>
-    <h2>فيديوهاتنا</h2>
-    <p class="lead">دوسي على أي واحد يكبر</p>
+  <section id="films" class="band">
+    <p class="kicker light" data-t="films.k">٠٦ · ذكرياتنا بتتحرك</p>
+    <h2 class="band-h" data-t="films.h">فيديوهاتنا</h2>
+    <p class="lead light" data-t="films.lead">دوسي على أي واحد يكبر</p>
     <div class="sheet" id="filmSheet"></div>
-    <div class="center"><button class="btn" id="moreFilms" type="button"></button></div>
-    <p class="verse" id="vFilms"></p>
+    <div class="center"><button class="btn light" id="moreFilms" type="button"></button></div>
+    <p class="verse light" id="vFilms"></p>
   </section>
 
   <!-- ٠٧ -->
   <section id="us" class="sec">
-    <p class="kicker">٠٧ — إحنا</p>
-    <h2>إحنا الاتنين</h2>
-    <div class="letter" id="letterUs"></div>
-    <div class="usgrid" id="usGrid"></div>
-    <h3 class="sub-h">وده أنا.. كيمي</h3>
-    <div class="hisrow" id="hisRow"></div>
-    <div class="sheet small" id="hisSheet"></div>
-    <p class="verse" id="vUs"></p>
+    <div class="panel">
+      <div class="panel-in">
+        <p class="kicker" data-t="us.k">٠٧ · إحنا</p>
+        <h2 class="script-h" data-t="us.h">إحنا الاتنين</h2>
+        <div class="letter" id="letterUs"></div>
+        <div class="usgrid" id="usGrid"></div>
+        <h3 class="sub-h" data-t="us.sub">وده أنا.. كيمي</h3>
+        <div class="hisrow" id="hisRow"></div>
+        <div class="sheet small" id="hisSheet"></div>
+        <p class="verse" id="vUs"></p>
+      </div>
+    </div>
   </section>
 
   <!-- ٠٨ -->
   <section id="ask" class="sec">
-    <p class="kicker">٠٨ — ٣ أسئلة</p>
-    <h2>قبل ما تقفلي الصفحة</h2>
-    <div class="card" id="askCard">
-      <div class="dots" id="dots" aria-hidden="true"></div>
-      <h3 class="q-title" id="qTitle"></h3>
-      <div class="opts" id="qOpts"></div>
-      <form class="msgform" id="qForm" hidden>
-        <label class="sr" for="qmsg">رسالتك لكيمي</label>
-        <textarea id="qmsg" rows="3" maxlength="700" placeholder="اكتبي من قلبك.."></textarea>
-        <button class="btn solid" type="submit">إرسال</button>
-      </form>
-      <p class="reply" id="qReply" role="status"></p>
-      <button class="btn" id="qNext" type="button" hidden>اللي بعده</button>
+    <div class="panel">
+      <div class="panel-in">
+        <p class="kicker" data-t="ask.k">٠٨ · ٣ أسئلة</p>
+        <h2 class="script-h" data-t="ask.h">قبل ما تقفلي الصفحة</h2>
+        <div class="card" id="askCard">
+          <div class="dots" id="dots" aria-hidden="true"></div>
+          <h3 class="q-title" id="qTitle"></h3>
+          <div class="opts" id="qOpts"></div>
+          <form class="msgform" id="qForm" hidden>
+            <label class="sr" for="qmsg">رسالتك لكيمي</label>
+            <textarea id="qmsg" rows="3" maxlength="700" placeholder="اكتبي من قلبك.."></textarea>
+            <button class="btn solid" type="submit">إرسال</button>
+          </form>
+          <p class="reply" id="qReply" role="status"></p>
+          <button class="btn" id="qNext" type="button" hidden>اللي بعده</button>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ٠٩ -->
-  <section id="letter" class="sec end">
-    <p class="kicker">٠٩ — الرسالة</p>
-    <div class="letter big-letter" id="letterEnd"></div>
-    <p class="verse" id="vEnd"></p>
-    <h2 class="end-q">هتكمّلي معايا العمر كله يا جنجونتي؟</h2>
-    <button class="btn solid big" id="yes" type="button">موافقة</button>
-    <p class="sign"><span id="hisName"></span> <svg viewBox="0 0 32 29" aria-hidden="true"><use href="#heart"/></svg> <span id="herName"></span></p>
-    <p class="small-note">٢٠٢٧ — وكل اللي بعدها</p>
+  <section id="letter" class="sec">
+    <div class="panel torn">
+      <div class="panel-in">
+        <svg class="doily" viewBox="0 0 120 120" aria-hidden="true">
+          <g fill="none" stroke="#b08d54" stroke-width=".9" opacity=".75">
+            <circle cx="0" cy="120" r="104" stroke-dasharray="2 6"/>
+            <circle cx="0" cy="120" r="84" stroke-dasharray="1 7"/>
+            <circle cx="0" cy="120" r="64" stroke-dasharray="2 5"/>
+            <circle cx="0" cy="120" r="44"/>
+          </g>
+        </svg>
+        <p class="kicker" data-t="end.k">٠٩ · الرسالة</p>
+        <div class="letter big-letter" id="letterEnd"></div>
+        <p class="verse" id="vEnd"></p>
+        <h2 class="end-q" data-t="end.q">هتكمّلي معايا العمر كله؟</h2>
+        <div class="center"><button class="btn solid big" id="yes" type="button" data-t="end.btn">موافقة</button></div>
+        <p class="sign"><span id="hisName"></span> <svg viewBox="0 0 32 29" aria-hidden="true"><use href="#heart"/></svg> <span id="herName"></span></p>
+        <p class="small-note" data-t="end.note">٢٠٢٧</p>
+      </div>
+    </div>
+    <footer class="foot">
+      <p>اتعمل لـ <b>جنجونة</b> من كيمي</p>
+      <a href="#hero" class="foot-up">فوق</a>
+    </footer>
   </section>
-
-  <footer class="foot">
-    <p>اتعمل لـ <b>جنجونة</b> — من كيمي</p>
-    <a href="#hero" class="foot-up">فوق</a>
-  </footer>
 </main>
 
 <!-- ==================== المشغّل ==================== -->
@@ -190,10 +239,10 @@
     <span id="pSub"></span>
   </div>
   <span class="p-live" id="pLive" aria-hidden="true"></span>
-  <div class="p-bar"><i id="pBar"></i></div>
   <button class="p-next" id="pNext" type="button" aria-label="الأغنية اللي بعدها">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14l9-7zM17 5h2v14h-2z"/></svg>
   </button>
+  <div class="p-bar"><i id="pBar"></i></div>
   <audio id="audio" preload="none"></audio>
 </div>
 
@@ -206,11 +255,19 @@
 </div>
 
 <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <filter id="wax" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
   <symbol id="heart" viewBox="0 0 32 29"><path d="M16 28S2 19.5 2 10.2C2 5.6 5.5 2 9.8 2c2.6 0 4.9 1.3 6.2 3.4C17.3 3.3 19.6 2 22.2 2 26.5 2 30 5.6 30 10.2 30 19.5 16 28 16 28Z" fill="currentColor"/></symbol>
 </svg>
 
 <script src="js/config.js"></script>
 <script src="js/media.js"></script>
-<script src="js/app.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
