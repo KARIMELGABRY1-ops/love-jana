@@ -453,3 +453,48 @@ textarea::placeholder{color:rgba(58,13,22,.32)}
 
 /* تلات قلوب */
 .hf{padding:0;border:0;background:none;border-radius:0}
+
+/* ============================================================
+   القلب المقلوب: البيج هو الأرض، والبرجندي هو الحبر واللمسة
+   ============================================================ */
+body{background:#ece0c8;color:#3a0d16}
+.bg{background:
+  radial-gradient(120% 70% at 50% 0%, #f7eedd 0%, #eee2ca 45%, #e4d5b8 100%)}
+.bg::before{opacity:.14}
+.bg::after{background:radial-gradient(85% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(120,80,50,.16) 100%)}
+.flo{opacity:.5}
+.grain{opacity:.05;mix-blend-mode:multiply}
+
+/* الأشرطة بقت كروت برجندي */
+.band{max-width:760px;margin:clamp(20px,5vw,44px) auto;padding:clamp(30px,6vw,52px) clamp(16px,4vw,36px);
+  border-radius:6px;background:linear-gradient(178deg,#430d1c 0%,#3b0a17 55%,#2a050f 100%);
+  box-shadow:0 30px 56px -28px rgba(60,20,20,.75),0 0 0 1px rgba(176,141,84,.35),
+             inset 0 0 0 6px rgba(42,5,15,.5),inset 0 0 0 7px rgba(201,173,136,.22);
+  overflow:hidden}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:url("../assets/svg/leaves-tile.svg");background-size:300px}
+.band > *{position:relative;z-index:1}
+
+/* الشريط العلوي على البيج */
+.nav{background:rgba(247,238,221,.92);border-bottom:1px solid rgba(176,141,84,.35);
+  box-shadow:0 6px 18px -12px rgba(90,40,30,.5)}
+.nav-brand{color:#7d1b2f}
+.nav-links a{color:#6b3a44}
+.nav-links a:hover{background:rgba(125,27,47,.1);color:#3a0d16}
+.nav-links a.on{color:#7d1b2f;background:rgba(125,27,47,.12)}
+
+/* الورق أفتح من الأرض */
+.panel{background:linear-gradient(178deg,#fdf9ef 0%,#f8f0df 45%,#f2e7d2 100%);
+  box-shadow:0 26px 50px -30px rgba(90,40,30,.6),0 0 0 1px rgba(120,80,50,.14)}
+.sec{padding:clamp(12px,3vw,26px) clamp(10px,3.5vw,22px)}
+
+/* فيديوهات: كروت مش شيت */
+.sheet{grid-template-columns:repeat(3,1fr);gap:14px}
+.pol{padding:9px 9px 8px;aspect-ratio:auto;border-radius:4px;background:linear-gradient(180deg,#fdf8ec,#f4e9d6);
+  border:1px solid rgba(176,141,84,.5);box-shadow:0 14px 24px -16px rgba(20,2,7,.75)}
+.pol img{aspect-ratio:9/16;border-radius:2px}
+.pol .play{inset:9px;border-radius:2px}
+.pol .dur{position:static;display:block;margin:7px auto 0;background:none;color:#7a4a52;
+  text-align:center;font-size:10.5px;letter-spacing:.06em}
+.pol:hover{transform:translateY(-4px)}
+@media (max-width:640px){.sheet,.sheet.small{grid-template-columns:repeat(2,1fr);gap:10px}}
