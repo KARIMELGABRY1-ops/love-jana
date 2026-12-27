@@ -498,3 +498,27 @@ body{background:#ece0c8;color:#3a0d16}
   text-align:center;font-size:10.5px;letter-spacing:.06em}
 .pol:hover{transform:translateY(-4px)}
 @media (max-width:640px){.sheet,.sheet.small{grid-template-columns:repeat(2,1fr);gap:10px}}
+
+/* ============================================================
+   المدخل: غلاف برجندي، ظرف ب flaps واضحة، شمع مطبوع
+   ============================================================ */
+#gate{background:
+  radial-gradient(90% 60% at 50% 40%, #4a0e1e 0%, #35080f 45%, #22040c 100%)}
+#gate::before{content:"";position:absolute;inset:-8%;opacity:.85;
+  background-image:url("../assets/svg/leaves-tile.svg");background-size:260px}
+#gate::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(70% 50% at 50% 50%, rgba(0,0,0,0) 35%, rgba(8,0,2,.7) 100%)}
+.env-wrap{position:relative;z-index:2}
+.env{filter:drop-shadow(0 30px 46px rgba(0,0,0,.65))}
+.env-body{background:linear-gradient(165deg,#fbf4e4,#eadcbe 62%,#dccaa6);
+  box-shadow:inset 0 0 0 1px rgba(176,141,84,.55)}
+.env-front{background:linear-gradient(160deg,#f6edda,#e6d6b7 70%,#dcc9a4);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 -1px 0 rgba(120,80,50,.18)}
+.env-flap{background:linear-gradient(178deg,#f8f0e0,#e3d2b1 92%);
+  box-shadow:0 6px 14px rgba(60,20,20,.28),inset 0 -1px 0 rgba(120,80,50,.25)}
+.env-to{color:#6b1428}
+.env-hint{color:rgba(246,236,217,.55)}
+
+/* الفروع على البيج: أغمق وأصغر وأكتر رقّة */
+.bg::before{opacity:.1;background-size:200px 200px;mix-blend-mode:multiply}
+.flo{opacity:.32;width:min(62vw,360px);mix-blend-mode:multiply}
