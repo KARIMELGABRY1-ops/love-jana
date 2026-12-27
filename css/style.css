@@ -545,3 +545,9 @@ body{background:#ece0c8;color:#3a0d16}
   background:
     linear-gradient(to bottom right,transparent calc(50% - .6px),rgba(120,80,50,.28) 50%,transparent calc(50% + .6px)),
     linear-gradient(to bottom left,transparent calc(50% - .6px),rgba(120,80,50,.28) 50%,transparent calc(50% + .6px))}
+
+/* الاسم على الظرف تحت الشمع */
+.env-name{top:77%;font-size:clamp(1rem,4.2vw,1.3rem)}
+.seal{top:50%}
+.verse.light{color:rgba(246,236,217,.92)}
+#gate .gate-verse,#gate .verse.light{color:rgba(246,236,217,.9);font-size:clamp(.95rem,3.8vw,1.1rem)}
