@@ -125,7 +125,7 @@
     $('#site').hidden = false;
     box.hidden = false;
     gate.classList.add('gone');
-    window.Main && window.Main.start();
+    document.addEventListener('DOMContentLoaded', function () { window.Main && window.Main.start(); });
   }
 
   window.Intro = { openWA: openWA, waURL: waURL, reveal: reveal };
