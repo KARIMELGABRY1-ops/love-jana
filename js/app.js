@@ -108,6 +108,7 @@
     });
     audio.addEventListener('ended', function () { play((cur + 1) % C.songs.length); });
     pp.addEventListener('click', toggle);
+    paint();
     pNext.addEventListener('click', function () { play((cur + 1) % C.songs.length); });
     return {
       start: function () { box.hidden = false; play(0, true); },
