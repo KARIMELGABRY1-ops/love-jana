@@ -93,7 +93,9 @@ a{color:inherit;text-decoration:none}
   transition:transform .3s,opacity .5s}
 .seal svg{width:40%;height:40%;filter:drop-shadow(0 1px 1px rgba(0,0,0,.65)) drop-shadow(0 -1px 0 rgba(255,255,255,.18))}
 .seal:hover{transform:translate(-50%,-50%) scale(1.04)}
-.seal:active{transform:translate(-50%,-50%) scale(.97)}
+.seal:active{transform:translate(-50%,-50%) scale(.96);
+  box-shadow:inset 0 -4px 9px rgba(0,0,0,.6),inset 0 9px 16px rgba(0,0,0,.5),
+             inset 0 0 0 2px rgba(0,0,0,.18),0 3px 8px rgba(0,0,0,.35)}
 #gate.open .seal{opacity:0;transform:translate(-50%,-50%) scale(1.25) rotate(12deg)}
 .env-hint{font-family:var(--sans);font-size:12.5px;letter-spacing:.06em;color:var(--cream-45);margin:0}
 .gate-verse{margin:0;font-size:clamp(1rem,4vw,1.18rem)}
