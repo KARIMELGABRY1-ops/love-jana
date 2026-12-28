@@ -551,3 +551,11 @@ body{background:#ece0c8;color:#3a0d16}
 .seal{top:50%}
 .verse.light{color:rgba(246,236,217,.92)}
 #gate .gate-verse,#gate .verse.light{color:rgba(246,236,217,.9);font-size:clamp(.95rem,3.8vw,1.1rem)}
+
+/* ---------- الصور راقدة على الورق ---------- */
+.pol,.usgrid button,.sheet.small .pol{transform:rotate(var(--tilt,0deg)) translateY(var(--lift,0px))}
+.pol:nth-child(3n+1),.usgrid button:nth-child(3n+1){--tilt:-.75deg}
+.pol:nth-child(3n+2),.usgrid button:nth-child(3n+2){--tilt:.55deg}
+.pol:nth-child(3n+3),.usgrid button:nth-child(3n+3){--tilt:-.3deg}
+.pol:hover,.usgrid button:hover{--tilt:0deg;--lift:-4px}
+@media (prefers-reduced-motion:reduce){.pol,.usgrid button{--tilt:0deg}}
